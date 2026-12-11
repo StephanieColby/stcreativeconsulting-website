@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About and contact | Stephanie Taylor Creative Consulting</title>
+<meta name="claude:search" content="A four-page small business website for a consulting studio serving nonprofits and small businesses, with a home page, services and pricing, a portfolio of case studies, and an about and contact page. A light art deco style in olive, charcoal and antique gold, with sunburst fans, arched tiles, double hairline rules, a serif headline and a four-block logo with an olive branch. Also called a consultant portfolio site or freelancer landing page.">
+<meta name="description" content="Stephanie Taylor helps nonprofits and small businesses in the Papillion and Omaha area get organized and get seen. Get in touch to start with a check-up.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/logo-mark.svg" alt=""><span>Stephanie Taylor<br><small style="font-family:var(--sans);font-size:10px;letter-spacing:0.28em;color:var(--olive);">CREATIVE CONSULTING</small></span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">MENU</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Work</a>
+      <a href="about.html" class="active" aria-current="page">About</a>
+      <a href="about.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">About</p>
+    <h1>Hi, I'm <em>Stephanie</em></h1>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:56px;align-items:start;" id="about-grid">
+    <div class="about-photo">
+      <img src="images/stephanie.jpg" alt="Stephanie Taylor" style="width:100%;height:100%;object-fit:cover;" onerror="this.replaceWith('Your photo here')">
+    </div>
+    <div>
+      <p class="lead" style="color:var(--charcoal);">I've spent more than ten years keeping busy places running, from breweries and restaurants to a vet clinic around Papillion. Hiring, training, budgets, inventory, events. If it needed organizing, I was usually the one doing it.</p>
+      <p>In 2023 I joined American Legion Post 32 as Operations Manager. That's where I saw how much small organizations do with so little. Whether it's a nonprofit or a local shop, the people are passionate, but they're often working from sticky notes, old logins and one person who knows how everything works.</p>
+      <p>So I started building the things that make it easier: a clear website, tracking sheets anyone can follow, campaigns that explain why the work matters, and handoff plans so nothing falls apart when someone steps away.</p>
+      <p>That's what I do now for other organizations. I don't build anything you can't understand or manage. My goal is to make you visible, connect your mission to a message people get, and leave you with tools you can keep running on your own.</p>
+      <p>I'm based in Papillion, Nebraska, and I work with groups across the Omaha area and online.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap olive-branch-section">
+    <img src="images/olive-branch.svg" alt="">
+    <div>
+      <p class="eyebrow">The olive branch</p>
+      <h2>Reaching out <em>first</em></h2>
+      <p>An olive branch is an offer to work together. It's how I like to start every project: I show up, listen and meet you where you are, no judgment about the sticky notes.</p>
+      <p style="margin:0;">It also covers two things I love: civic life, where the olive branch has meant peace and cooperation for centuries, and a really good Italian dinner.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="scroll-margin-top:80px;">
+  <div class="wrap" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:56px;align-items:start;" id="contact-grid">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Let's <em>talk</em></h2>
+      <p>Tell me a little about your organization and what feels messy right now, and we'll figure out where to start together.</p>
+      <p><strong>Email</strong><br><a href="mailto:you@example.com"><span class="fill-in">your business email</span></a></p>
+      <p><strong>Based in</strong><br>Papillion, Nebraska</p>
+    </div>
+    <!-- To make this form send to your email, sign up free at formspree.io and paste your form ID below. -->
+    <form action="https://formspree.io/f/YOUR-FORM-ID" method="POST">
+      <div><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
+      <div><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+      <div><label for="org">Organization</label><input id="org" name="organization"></div>
+      <div>
+        <label for="budget">Yearly budget or sales</label>
+        <select id="budget" name="budget">
+          <option>Under $50K</option>
+          <option>$50K – $250K</option>
+          <option>$250K – $1M</option>
+          <option>Over $1M</option>
+          <option>Not sure</option>
+        </select>
+      </div>
+      <div>
+        <label for="interest">What are you interested in?</label>
+        <select id="interest" name="interest">
+          <option>A check-up</option>
+          <option>A starter kit</option>
+          <option>Custom work</option>
+          <option>Monthly support</option>
+          <option>The Olive Branch Program (donated hours)</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <div><label for="msg">What feels messy right now?</label><textarea id="msg" name="message"></textarea></div>
+      <div><button class="btn" type="submit">Send message</button></div>
+    </form>
+  </div>
+</section>
+
+<style>
+  @media (max-width: 860px) { #about-grid, #contact-grid { grid-template-columns: 1fr !important; } }
+</style>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 Stephanie Taylor Creative Consulting &middot; Papillion, Nebraska</span>
+    <span><a href="services.html">Services</a> &middot; <a href="portfolio.html">Work</a> &middot; <a href="about.html">About</a> &middot; <a href="about.html#contact">Contact</a></span>
+  </div>
+</footer>
+<script>
+  var t = document.querySelector('.nav-toggle'), n = document.getElementById('nav');
+  t.addEventListener('click', function () {
+    var open = n.classList.toggle('open');
+    t.setAttribute('aria-expanded', open);
+  });
+</script>
+</body>
+</html>
