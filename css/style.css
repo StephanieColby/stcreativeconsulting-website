@@ -478,3 +478,5 @@ h1 em, h2 em { color: #9A7A45; }
   .ph-fan { width: 120px; height: 60px; bottom: 30px; }
   .deco-arch { max-width: 160px; }
 }
+/* Small notes under the card rows: centered to match the cards */
+.note { text-align: center; margin-left: auto; margin-right: auto; }
