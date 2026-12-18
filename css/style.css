@@ -415,29 +415,16 @@ h1 em, h2 em { color: #9A7A45; }
 @keyframes stamp-spin { to { transform: rotate(360deg); } }
 .hero-stamp { position: absolute; width: 124px; height: 124px; left: -44px; bottom: -40px; filter: drop-shadow(0 4px 10px rgba(51,53,46,.12)); }
 
-/* Mission band: a sprig reaching over the top edge */
-.mission-band { overflow-x: clip; }
-.mission-band .wrap { position: relative; }
-.band-sprig { position: absolute; right: 2%; top: -150px; width: 250px; transform: rotate(-8deg); z-index: 2; pointer-events: none; }
 
-/* Four values: sprig resting on the first arch */
-.value.growth { overflow: visible; }
-.values-sprig { position: absolute; z-index: 2; width: 150px; top: -62px; left: -34px; transform: rotate(-14deg); pointer-events: none; }
 
-/* Olive Branch Program card: small sprig badge */
-.card-sprig { width: 88px; margin: -24px auto 8px; }
 
-/* CTA: script line and sprigs in the bottom corners */
+/* CTA: script line */
 .script-note { font-family: var(--script); font-size: clamp(34px, 4vw, 46px); line-height: 1; color: #D9BD8C; margin: 0 0 6px; }
-.cta-sprig { position: absolute; bottom: -34px; width: 230px; z-index: 0; pointer-events: none; opacity: .95; }
-.cta-sprig.left { left: -10px; transform: rotate(18deg); }
-.cta-sprig.right { right: -10px; transform: scaleX(-1) rotate(18deg); }
 
-/* Inner page heroes: sprig and sparkles on the right */
+/* Inner page heroes: gold line fan and sparkles on the right */
 .page-hero { position: relative; overflow: hidden; }
 .page-hero .wrap { position: relative; }
 .page-hero-art { position: absolute; right: 24px; top: 50%; transform: translateY(-50%); width: 240px; height: 230px; pointer-events: none; }
-.page-hero-art .ph-sprig { width: 230px; transform: rotate(-6deg); }
 .page-hero-art .sp-a { top: -6px; left: -12px; width: 24px; height: 24px; }
 .page-hero-art .sp-b { bottom: 6px; right: 0; width: 14px; height: 14px; }
 .page-hero h1, .page-hero .lead { max-width: calc(100% - 280px); }
@@ -459,12 +446,35 @@ h1 em, h2 em { color: #9A7A45; }
   .hero-art { width: 210px; order: -1; }
   .hero-stamp { width: 88px; height: 88px; left: -36px; bottom: -26px; }
   .hero .sp-h1 { display: none; }
-  .band-sprig { width: 150px; top: -96px; right: 0; }
-  .values-sprig { width: 110px; top: -48px; left: -14px; }
-  .cta-sprig { width: 140px; bottom: -24px; }
   .page-hero-art { width: 120px; height: 110px; top: 18px; right: 8px; transform: none; opacity: .9; }
-  .page-hero-art .ph-sprig { width: 110px; }
   .page-hero h1, .page-hero .lead { max-width: 100%; }
   .page-hero .eyebrow { max-width: calc(100% - 120px); }
   .about-stamp { width: 92px; height: 92px; right: 0; }
+}
+
+/* ===== Gold line ornaments (round 4): replace the big olive sprig accents ===== */
+.band-fan, .ph-fan, .deco-arch span {
+  background:
+    radial-gradient(circle at 50% 100%, transparent 0 30%, var(--gold) 30% calc(30% + 1px), transparent calc(30% + 1px) 36%, var(--gold) 36% calc(36% + 1px), transparent calc(36% + 1px)),
+    repeating-conic-gradient(from -90deg at 50% 100%, var(--gold) 0deg 0.7deg, transparent 0.7deg 12deg);
+  -webkit-mask: radial-gradient(circle at 50% 100%, transparent 0 30%, #000 30% 70%, transparent 71%);
+          mask: radial-gradient(circle at 50% 100%, transparent 0 30%, #000 30% 70%, transparent 71%);
+}
+/* Mission band: a half sunburst rising from the bottom right */
+.mission-band { overflow: hidden; }
+.mission-band .wrap { position: relative; z-index: 1; }
+.band-fan { position: absolute; right: -20px; bottom: 16px; width: 300px; height: 150px; opacity: .55; pointer-events: none; z-index: 0; }
+/* Page heroes */
+.ph-fan { position: absolute; left: 0; bottom: 20px; height: 115px; width: 230px; opacity: .8; }
+/* Olive Branch sections: arched gold frame with a fan inside */
+.deco-arch { position: relative; width: 100%; max-width: 260px; aspect-ratio: 4 / 5; justify-self: center;
+  border: 1px solid var(--gold); border-radius: 400px 400px 0 0; outline: 1px solid var(--deco-soft); outline-offset: 8px; margin: 10px; }
+.deco-arch span { position: absolute; left: 10%; right: 10%; bottom: 0; aspect-ratio: 2 / 1; opacity: .85; }
+.deco-arch::after { content: ""; position: absolute; left: 50%; top: 22%; width: 26px; height: 26px; transform: translateX(-50%);
+  background: url(../images/sparkle.svg) center / contain no-repeat; }
+.branch-divider img { width: 22px; }
+@media (max-width: 860px) {
+  .band-fan { width: 240px; height: 120px; right: -20px; }
+  .ph-fan { width: 120px; height: 60px; bottom: 30px; }
+  .deco-arch { max-width: 160px; }
 }
