@@ -121,6 +121,10 @@
     var p = new URLSearchParams(location.search).get('path');
     var msg = document.getElementById('msg');
     if (p && paths[p] && msg && !msg.value) msg.value = "I'm interested in the \u201c" + paths[p] + "\u201d path.\n\n";
+    // Coming from a project on the Work page: note the kind of help
+    var needs = { websites: 'a website', branding: 'branding and marketing', operations: 'nonprofit operations' };
+    var w = new URLSearchParams(location.search).get('need');
+    if (w && needs[w] && msg && !msg.value) msg.value = "I'm interested in help with " + needs[w] + ".\n\n";
   })();
 </script>
 <style>

@@ -4,8 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio | Stephanie Taylor Creative Consulting</title>
-<meta name="claude:search" content="A four-page small business website for a consulting studio serving nonprofits and small businesses, with a home page, services and pricing, a portfolio of case studies, and an about and contact page. A light art deco style in olive, charcoal and antique gold, with sunburst fans, arched tiles, double hairline rules, a serif headline and a four-block logo with an olive branch. Also called a consultant portfolio site or freelancer landing page.">
-<meta name="description" content="Case studies from American Legion Post 32, Moving Veterans Forward and the Papillion Community Foundation: websites, operations systems and campaigns.">
+<meta name="description" content="Websites, branding and nonprofit operations work for American Legion Post 32, Moving Veterans Forward, the Papillion Community Foundation and the Papillion Business Association.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,52 +31,108 @@
     <div class="page-hero-art" aria-hidden="true"><div class="ph-fan"></div><img class="sparkle sp-a" src="images/sparkle.svg" alt="" aria-hidden="true"><img class="sparkle sp-b" src="images/sparkle.svg" alt="" aria-hidden="true"></div>
     <p class="eyebrow">Portfolio</p>
     <h1>Work that <em>keeps working</em></h1>
-    <p class="lead">Real projects for real organizations, each one built so the people there can keep it going.</p>
+    <p class="lead">Real projects for real organizations, each one built so the people there can keep it going. Pick the kind of help you need to see the work that matches.</p>
   </div>
 </section>
 
-<section>
+<section class="lanes-section">
   <div class="wrap">
-    <p class="eyebrow">Websites</p>
-    <div class="grid grid-3">
-      <a class="work-card" href="#post32-website">
-        <div class="shot"><img src="images/work/post32-website.jpg" alt="American Legion Post 32 website" onerror="this.replaceWith('Screenshot: Post 32 website')"></div>
-        <div class="body"><span class="tag">Visibility</span><h3>American Legion Post 32 website</h3><p>A clear, easy-to-update home for a busy veterans' post.</p></div>
-      </a>
-      <a class="work-card" href="#mvf-website">
-        <div class="shot"><img src="images/work/mvf-website.jpg" alt="Moving Veterans Forward website" onerror="this.replaceWith('Screenshot: MVF website')"></div>
-        <div class="body"><span class="tag">Sustainability</span><h3>Moving Veterans Forward website</h3><p>A custom HubSpot site that moved them off an agency and onto a platform they run themselves.</p></div>
-      </a>
-      <a class="work-card" href="#pcf-website">
-        <div class="shot"><img src="images/work/pcf-website.jpg" alt="Papillion Community Foundation website" onerror="this.replaceWith('Screenshot: PCF website')"></div>
-        <div class="body"><span class="tag">Connection</span><h3>Papillion Community Foundation website</h3><p>Event pages and updates for a foundation that brings thousands of people downtown.</p></div>
-      </a>
+    <h2 class="lanes-title" id="lanes-title">What do you <em>need</em>?</h2>
+    <div class="lane-picker" role="group" aria-labelledby="lanes-title">
+      <button type="button" class="lane-btn" data-lane="websites" aria-pressed="false">
+        <span class="lane-name">Websites</span>
+        <span class="lane-desc">New sites, refreshes and moves off costly or agency-run platforms.</span>
+      </button>
+      <button type="button" class="lane-btn" data-lane="branding" aria-pressed="false">
+        <span class="lane-name">Branding and marketing</span>
+        <span class="lane-desc">Brand guides, graphics, campaigns and newsletters that look like they belong together.</span>
+      </button>
+      <button type="button" class="lane-btn" data-lane="operations" aria-pressed="false">
+        <span class="lane-name">Nonprofit operations</span>
+        <span class="lane-desc">Processes, tracking and member systems, so the work doesn't depend on one person.</span>
+      </button>
     </div>
-    <p class="eyebrow" style="margin-top:56px;">Systems and campaigns</p>
-    <div class="grid grid-3">
-      <a class="work-card" href="#post32-systems">
+    <p class="lane-status" aria-live="polite">
+      <span id="lane-count">Showing all 7 projects.</span>
+      <a id="lane-services" href="services.html#help" hidden>See what this help includes and costs &rarr;</a>
+      <button type="button" class="lane-reset" id="lane-reset" hidden>Show all work</button>
+    </p>
+
+    <div class="grid grid-3 work-grid">
+      <a class="work-card" href="#post32" data-lanes="websites branding">
+        <div class="shot"><img src="images/work/post32-website.jpg" alt="American Legion Post 32 website" onerror="this.replaceWith('Screenshot: Post 32 website')"></div>
+        <div class="body">
+          <p class="lane-labels">Websites &middot; Branding and marketing</p>
+          <h3>American Legion Post 32</h3>
+          <p>A refreshed site, clearer member communication and new ways for the community to find the Post.</p>
+          <ul class="chips" aria-label="Scope of work"><li>Site refresh</li><li>Meeting highlights page</li><li>QR landing page</li><li>Newsletters</li><li>Yelp listing</li></ul>
+        </div>
+      </a>
+      <a class="work-card" href="#mvf" data-lanes="websites">
+        <div class="shot"><img src="images/work/mvf-website.jpg" alt="Moving Veterans Forward website" onerror="this.replaceWith('Screenshot: MVF website')"></div>
+        <div class="body">
+          <p class="lane-labels">Websites</p>
+          <h3>Moving Veterans Forward</h3>
+          <p>Moving a veterans' nonprofit off an agency-run WordPress site and onto a platform they run themselves.</p>
+          <ul class="chips" aria-label="Scope of work"><li>Platform move</li><li>HubSpot build</li><li>Page design</li><li class="chip-status">In progress</li></ul>
+        </div>
+      </a>
+      <a class="work-card" href="#pcf" data-lanes="branding websites">
+        <div class="shot"><img src="images/work/pcf-website.jpg" alt="Papillion Community Foundation partner and event materials" onerror="this.replaceWith('Screenshot: PCF partner kit')"></div>
+        <div class="body">
+          <p class="lane-labels">Branding and marketing &middot; Websites</p>
+          <h3>Papillion Community Foundation</h3>
+          <p>One consistent look across partner materials, board pieces and event brands.</p>
+          <ul class="chips" aria-label="Scope of work"><li>Partner recognition kit</li><li>Board one-pager</li><li>Event branding</li><li>Event webpage</li></ul>
+        </div>
+      </a>
+      <a class="work-card" href="#pba" data-lanes="websites operations">
+        <div class="shot"><img src="images/work/pba-website.jpg" alt="Papillion Business Association website" onerror="this.replaceWith('Screenshot: PBA website')"></div>
+        <div class="body">
+          <p class="lane-labels">Websites &middot; Nonprofit operations</p>
+          <h3>Papillion Business Association</h3>
+          <p>A rebuilt site for all of Papillion, hosting the association controls, and member benefits that match reality.</p>
+          <ul class="chips" aria-label="Scope of work"><li>Site rebuild</li><li>Hosting move</li><li>Member benefits</li><li>Dues setup</li><li class="chip-status">In progress</li></ul>
+        </div>
+      </a>
+      <a class="work-card" href="#post32-systems" data-lanes="operations">
         <div class="shot"><img src="images/work/post32-systems.jpg" alt="Post 32 operations tracking sheets" onerror="this.replaceWith('Screenshot: tracking sheets')"></div>
-        <div class="body"><span class="tag">Sustainability</span><h3>Post 32 operations systems</h3><p>Hall rentals, payroll prep and contacts, in tools staff can run on their own.</p></div>
+        <div class="body">
+          <p class="lane-labels">Nonprofit operations</p>
+          <h3>Post 32 operations systems</h3>
+          <p>Hall rentals, payroll prep and contacts, in tools staff can run on their own.</p>
+          <ul class="chips" aria-label="Scope of work"><li>Hall rental tracking</li><li>Payroll prep</li><li>Contact database</li><li>Service officer process</li></ul>
+        </div>
       </a>
-      <a class="work-card" href="#bingo-voice">
+      <a class="work-card" href="#bingo-voice" data-lanes="branding operations">
         <div class="shot"><img src="images/work/bingo-voice.jpg" alt="Bingo Needs Your Voice campaign graphic" onerror="this.replaceWith('Graphic: Bingo Needs Your Voice')"></div>
-        <div class="body"><span class="tag">Connection</span><h3>Bingo Needs Your Voice</h3><p>Rallying Legion posts across Nebraska to speak up for bingo funding.</p></div>
+        <div class="body">
+          <p class="lane-labels">Branding and marketing &middot; Nonprofit operations</p>
+          <h3>Bingo Needs Your Voice</h3>
+          <p>Rallying Legion posts across Nebraska to speak up for bingo funding.</p>
+          <ul class="chips" aria-label="Scope of work"><li>Campaign message</li><li>Graphics</li><li>Post outreach</li></ul>
+        </div>
       </a>
-      <a class="work-card" href="#post32-events">
+      <a class="work-card" href="#post32-events" data-lanes="branding">
         <div class="shot"><img src="images/work/post32-events.jpg" alt="Post 32 Veterans Day and Bingo Night graphics" onerror="this.replaceWith('Graphics: Veterans Day and Bingo Night')"></div>
-        <div class="body"><span class="tag">Connection</span><h3>Post 32 events and campaigns</h3><p>Veterans Day 2026 and Bingo Night, promoted with clean, consistent graphics.</p></div>
+        <div class="body">
+          <p class="lane-labels">Branding and marketing</p>
+          <h3>Post 32 events and campaigns</h3>
+          <p>Veterans Day 2026 and Bingo Night, promoted with clean, consistent graphics.</p>
+          <ul class="chips" aria-label="Scope of work"><li>Event graphics</li><li>Social posts</li><li>TV menus</li><li>Reusable templates</li></ul>
+        </div>
       </a>
     </div>
   </div>
 </section>
 
-<article class="case" id="post32-website">
+<article class="case" id="post32" data-lanes="websites branding">
   <div class="wrap">
     <div>
-      <span class="tag">Visibility</span>
-      <h2>American Legion Post 32 website</h2>
+      <p class="lane-labels">Websites &middot; Branding and marketing</p>
+      <h2>American Legion Post 32</h2>
       <p><a href="https://americanlegionpost32.com">americanlegionpost32.com</a></p>
-      <div class="shot" style="aspect-ratio:16/10;background:var(--gray-band);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--text-soft);font-size:13px;">
+      <div class="shot case-shot">
         <img src="images/work/post32-website.jpg" alt="American Legion Post 32 website" onerror="this.replaceWith('Before and after screenshots')">
       </div>
     </div>
@@ -85,22 +140,30 @@
       <dt>The organization</dt>
       <dd>Harry Bossard Post 32 in Papillion, Nebraska, a veterans' post with a hall, weekly bingo and a long list of programs.</dd>
       <dt>The challenge</dt>
-      <dd>Members and the public needed one place to find events, hall rentals, programs and how to get help. <span class="fill-in">Add what the old site was missing.</span></dd>
+      <dd>Members and the public needed one clear place to find events, hall rentals and programs. Meeting minutes lived in Google Drive links that not every member could open.</dd>
+      <dt>Scope of work</dt>
+      <dd><ul class="chips"><li>Site refresh</li><li>Meeting highlights page</li><li>Minutes request form</li><li>QR landing page</li><li>Member newsletters</li><li>Giving Tuesday appeal</li><li>Yelp listing</li></ul></dd>
       <dt>What I did</dt>
-      <dd>Built a clear, simple site with pages for events, hall rentals, bingo and veteran services, set up so staff can update it without help.</dd>
+      <dd><ul class="did">
+        <li>Refreshed the site with cleaner pages and real photos.</li>
+        <li>Replaced the Drive links with a Meeting Highlights page and a Request Minutes form, so members stay informed without needing Drive access.</li>
+        <li>Built a QR code landing page for the Post's veterans donation drop box.</li>
+        <li>Ran the member email newsletters and the Giving Tuesday appeal.</li>
+        <li>Claimed the Post's Yelp page, which now brings in hall rental leads.</li>
+      </ul></dd>
       <dt>The result</dt>
-      <dd><span class="fill-in">Add a result: more hall rental inquiries, fewer phone calls asking for hours, or a quote from a Post officer.</span></dd>
+      <dd><span class="fill-in">Add a result: hall rental leads from Yelp, Giving Tuesday totals, or a quote from a Post officer.</span></dd>
     </dl>
+    <p class="case-next">Need help like this? <a href="services.html#help">See website and marketing help</a> &middot; <a href="about.html?need=websites#contact">Start a conversation</a></p>
   </div>
 </article>
 
-<article class="case" id="mvf-website">
+<article class="case" id="mvf" data-lanes="websites">
   <div class="wrap">
     <div>
-      <span class="tag">Sustainability</span>
-      <h2>Moving Veterans Forward website</h2>
-      <p><a href="https://mvfne.org">mvfne.org</a></p>
-      <div class="shot" style="aspect-ratio:16/10;background:var(--gray-band);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--text-soft);font-size:13px;">
+      <p class="lane-labels">Websites</p>
+      <h2>Moving Veterans Forward</h2>
+      <div class="shot case-shot">
         <img src="images/work/mvf-website.jpg" alt="Moving Veterans Forward website" onerror="this.replaceWith('Before and after screenshots')">
       </div>
     </div>
@@ -109,51 +172,95 @@
       <dd>Moving Veterans Forward helps homeless veterans in Nebraska and Iowa find housing and the support they need to become self-sufficient.</dd>
       <dt>The challenge</dt>
       <dd>The site lived on WordPress, managed by an outside agency the organization paid for every update. They wanted a stronger site they could run themselves, for less.</dd>
+      <dt>Scope of work</dt>
+      <dd><ul class="chips"><li>Move off WordPress</li><li>HubSpot build</li><li>Page design</li><li>Brand colors</li><li class="chip-status">In progress</li></ul></dd>
       <dt>What I did</dt>
-      <dd>Designed and built a custom theme in HubSpot, the contact system MVF already uses, in their navy and red with bold, military-inspired type and full-width photos. Pages include the mission and history, programs, ways to give with a built-in donation form, partners, contact with a map and FAQs, and intake pages for veterans and donations, all connected to their existing HubSpot forms.</dd>
-      <dt>Why it lasts</dt>
-      <dd>Every section is a simple editable block with labeled boxes for text, photos and buttons, and the site lives in a tool the team uses every day. No agency needed to change a phone number.</dd>
+      <dd><ul class="did">
+        <li>Moving the site off the agency's WordPress setup and onto HubSpot's free website builder, which MVF already uses, to cut costs.</li>
+        <li>Rebuilt the pages with a professional military look: colors from their army-green trucks plus red, yellow and white, with bold headings.</li>
+      </ul></dd>
+      <dt>Where it stands</dt>
+      <dd>The new site launches once the domain moves over.</dd>
       <dt>The result</dt>
       <dd><span class="fill-in">Add a result: monthly cost saved, or a quote from the executive director.</span></dd>
     </dl>
+    <p class="case-next">Need help like this? <a href="services.html#help">See website help</a> &middot; <a href="about.html?need=websites#contact">Start a conversation</a></p>
   </div>
 </article>
 
-<article class="case" id="pcf-website">
+<article class="case" id="pcf" data-lanes="branding websites">
   <div class="wrap">
     <div>
-      <span class="tag">Connection</span>
-      <h2>Papillion Community Foundation website</h2>
+      <p class="lane-labels">Branding and marketing &middot; Websites</p>
+      <h2>Papillion Community Foundation</h2>
       <p><a href="https://www.papillionfoundation.org">papillionfoundation.org</a></p>
-      <div class="shot" style="aspect-ratio:16/10;background:var(--gray-band);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--text-soft);font-size:13px;">
-        <img src="images/work/pcf-website.jpg" alt="Papillion Community Foundation website" onerror="this.replaceWith('Screenshot of an event page')">
+      <div class="shot case-shot">
+        <img src="images/work/pcf-website.jpg" alt="Papillion Community Foundation partner and event materials" onerror="this.replaceWith('Partner kit and event page screenshots')">
       </div>
     </div>
     <dl>
       <dt>The organization</dt>
       <dd>The Papillion Community Foundation supports programs that make Papillion a better place to live, and runs Papillion Days and Winter Wonderland, two of the biggest events in town.</dd>
       <dt>The challenge</dt>
-      <dd>Big events need a website that stays current before, during and after each one, with sponsors, schedules and giving campaigns all in one place.</dd>
+      <dd>With many partners and several big events, every piece needed to look like it belonged to the Foundation, while each event kept a personality of its own.</dd>
+      <dt>Scope of work</dt>
+      <dd><ul class="chips"><li>Partner recognition kit</li><li>Website badges</li><li>Window decals and stickers</li><li>Social posts</li><li>Board one-pager</li><li>Event branding</li><li>Event webpage</li></ul></dd>
       <dt>What I did</dt>
-      <dd>Built the Foundation's site on Squarespace and keep it current, with event pages for Winter Wonderland and Papillion Days, the Papillion Gives giving campaign, and a themed page for the Roll Into Spring fundraiser.</dd>
+      <dd><ul class="did">
+        <li>Made a Partner Recognition Kit: website badges for each partner level, window decals, stickers, social posts and an About PCF blurb, all matched to the 2027 Partner Catalog.</li>
+        <li>Made a one-page overview of the Foundation for its board.</li>
+        <li>Built event brands that each have their own look but still fit PCF: a Roll Into Spring brand sheet and live event webpage, and a brand guide for the 80th Papillion Days.</li>
+      </ul></dd>
       <dt>The result</dt>
-      <dd><span class="fill-in">Add a result: Papillion Gives totals, ticket sales, or sponsor feedback.</span></dd>
+      <dd><span class="fill-in">Add a result: partners using the kit, event turnout, or sponsor feedback.</span></dd>
     </dl>
+    <p class="case-next">Need help like this? <a href="services.html#help">See branding and marketing help</a> &middot; <a href="about.html?need=branding#contact">Start a conversation</a></p>
   </div>
 </article>
 
-<article class="case" id="post32-systems">
+<article class="case" id="pba" data-lanes="websites operations">
   <div class="wrap">
     <div>
-      <span class="tag">Sustainability</span>
+      <p class="lane-labels">Websites &middot; Nonprofit operations</p>
+      <h2>Papillion Business Association</h2>
+      <div class="shot case-shot">
+        <img src="images/work/pba-website.jpg" alt="Papillion Business Association website" onerror="this.replaceWith('Screenshot of the new site')">
+      </div>
+    </div>
+    <dl>
+      <dt>The organization</dt>
+      <dd>The Papillion Business Association, formerly the Papillion Downtown Business Association, brings local businesses together.</dd>
+      <dt>The challenge</dt>
+      <dd>The website covered only downtown and sat with an outside agency on a monthly plan, and the member benefits list needed to match what membership really includes.</dd>
+      <dt>Scope of work</dt>
+      <dd><ul class="chips"><li>Site rebuild</li><li>GitHub Pages</li><li>Hosting move</li><li>Member benefits</li><li>Dues setup</li><li class="chip-status">In progress</li></ul></dd>
+      <dt>What I did</dt>
+      <dd><ul class="did">
+        <li>Rebuilt the site on GitHub Pages and expanded it to cover all of Papillion.</li>
+        <li>Moving the hosting off the agency's monthly plan, so the association controls its own site.</li>
+        <li>Rewrote the member benefits list so it only promises what members actually get, and set up the dues section.</li>
+      </ul></dd>
+      <dt>The result</dt>
+      <dd><span class="fill-in">Add a result: monthly cost saved, or new members after launch.</span></dd>
+    </dl>
+    <p class="case-next">Need help like this? <a href="services.html#help">See website and operations help</a> &middot; <a href="about.html?need=operations#contact">Start a conversation</a></p>
+  </div>
+</article>
+
+<article class="case" id="post32-systems" data-lanes="operations">
+  <div class="wrap">
+    <div>
+      <p class="lane-labels">Nonprofit operations</p>
       <h2>Post 32 operations systems</h2>
-      <div class="shot" style="aspect-ratio:16/10;background:var(--gray-band);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--text-soft);font-size:13px;">
+      <div class="shot case-shot">
         <img src="images/work/post32-systems.jpg" alt="Post 32 tracking sheets" onerror="this.replaceWith('Screenshot of a tracking sheet, with names blurred')">
       </div>
     </div>
     <dl>
       <dt>The challenge</dt>
       <dd>Hall rentals, weekly payroll adjustments and contacts lived in people's heads, inboxes and scattered notes.</dd>
+      <dt>Scope of work</dt>
+      <dd><ul class="chips"><li>Hall rental tracking</li><li>Payroll prep sheets</li><li>Contact database</li><li>Service officer process</li></ul></dd>
       <dt>What I did</dt>
       <dd>Set up shared tracking sheets for hall rentals and weekly payroll prep, started a contact database, and laid out a step-by-step process for the Post's service officer program.</dd>
       <dt>Why it lasts</dt>
@@ -161,46 +268,53 @@
       <dt>The result</dt>
       <dd><span class="fill-in">Add a result: time saved each week, fewer missed rentals, or how handoffs go now.</span></dd>
     </dl>
+    <p class="case-next">Need help like this? <a href="services.html#help">See nonprofit operations help</a> &middot; <a href="about.html?need=operations#contact">Start a conversation</a></p>
   </div>
 </article>
 
-<article class="case" id="bingo-voice">
+<article class="case" id="bingo-voice" data-lanes="branding operations">
   <div class="wrap">
     <div>
-      <span class="tag">Connection</span>
+      <p class="lane-labels">Branding and marketing &middot; Nonprofit operations</p>
       <h2>Bingo Needs Your Voice</h2>
-      <div class="shot" style="aspect-ratio:16/10;background:var(--gray-band);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--text-soft);font-size:13px;">
+      <div class="shot case-shot">
         <img src="images/work/bingo-voice.jpg" alt="Bingo Needs Your Voice graphic" onerror="this.replaceWith('Campaign graphic')">
       </div>
     </div>
     <dl>
       <dt>The challenge</dt>
       <dd>A bill in the Nebraska Legislature affected how licensed bingo halls operate, and bingo funds veterans' programs at Legion posts across the state.</dd>
+      <dt>Scope of work</dt>
+      <dd><ul class="chips"><li>Campaign message</li><li>Graphics</li><li>Post outreach</li></ul></dd>
       <dt>What I did</dt>
       <dd>Created the campaign message and graphics, and reached out to other Legion posts to explain the bill and encourage them to testify.</dd>
       <dt>The result</dt>
       <dd><span class="fill-in">Add a result: how many posts joined, who testified, where the bill stands.</span></dd>
     </dl>
+    <p class="case-next">Need help like this? <a href="services.html#help">See marketing and operations help</a> &middot; <a href="about.html?need=branding#contact">Start a conversation</a></p>
   </div>
 </article>
 
-<article class="case" id="post32-events">
+<article class="case" id="post32-events" data-lanes="branding">
   <div class="wrap">
     <div>
-      <span class="tag">Connection</span>
+      <p class="lane-labels">Branding and marketing</p>
       <h2>Post 32 events and campaigns</h2>
-      <div class="shot" style="aspect-ratio:16/10;background:var(--gray-band);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--text-soft);font-size:13px;">
+      <div class="shot case-shot">
         <img src="images/work/post32-events.jpg" alt="Post 32 event graphics" onerror="this.replaceWith('Event graphics')">
       </div>
     </div>
     <dl>
       <dt>The challenge</dt>
       <dd>Events like Veterans Day and Bingo Night needed consistent promotion that volunteers could repeat year after year.</dd>
+      <dt>Scope of work</dt>
+      <dd><ul class="chips"><li>Event graphics</li><li>Social posts</li><li>TV menus</li><li>Reusable templates</li></ul></dd>
       <dt>What I did</dt>
       <dd>Designed matching graphics and posts for Veterans Day 2026 and Bingo Night, plus TV-ready menus for the hall, built as templates for next time.</dd>
       <dt>The result</dt>
       <dd><span class="fill-in">Add a result: attendance, engagement on posts, or feedback from members.</span></dd>
     </dl>
+    <p class="case-next">Need help like this? <a href="services.html#help">See branding and marketing help</a> &middot; <a href="about.html?need=branding#contact">Start a conversation</a></p>
   </div>
 </article>
 
@@ -212,12 +326,49 @@
   </div>
 </section>
 </main>
+</main>
 <footer class="site-footer">
   <div class="wrap">
     <span>&copy; 2026 Stephanie Taylor Creative Consulting &middot; Papillion, Nebraska</span>
     <span><a href="services.html">Services</a> &middot; <a href="portfolio.html">Work</a> &middot; <a href="about.html">About</a> &middot; <a href="about.html#contact">Contact</a></span>
   </div>
 </footer>
+<script>
+  // Work page: show only the projects in the lane a visitor picks
+  (function () {
+    var names = { websites: 'Websites', branding: 'Branding and marketing', operations: 'Nonprofit operations' };
+    var buttons = document.querySelectorAll('.lane-btn');
+    var items = document.querySelectorAll('.work-card[data-lanes], .case[data-lanes]');
+    var cards = document.querySelectorAll('.work-card[data-lanes]');
+    var count = document.getElementById('lane-count');
+    var more = document.getElementById('lane-services');
+    var reset = document.getElementById('lane-reset');
+    function show(lane) {
+      if (!names[lane]) lane = '';
+      var shown = 0;
+      items.forEach(function (el) {
+        var match = !lane || el.getAttribute('data-lanes').split(' ').indexOf(lane) > -1;
+        el.hidden = !match;
+        if (match && el.classList.contains('work-card')) shown++;
+      });
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lane') === lane ? 'true' : 'false'); });
+      count.textContent = lane
+        ? 'Showing ' + shown + ' of ' + cards.length + ' projects in ' + names[lane] + '.'
+        : 'Showing all ' + cards.length + ' projects.';
+      more.hidden = reset.hidden = !lane;
+      var url = new URL(location.href);
+      if (lane) url.searchParams.set('lane', lane); else url.searchParams.delete('lane');
+      try { history.replaceState(null, '', url); } catch (e) {}
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        show(b.getAttribute('aria-pressed') === 'true' ? '' : b.getAttribute('data-lane'));
+      });
+    });
+    reset.addEventListener('click', function () { show(''); });
+    show(new URLSearchParams(location.search).get('lane'));
+  })();
+</script>
 <script>
   var t = document.querySelector('.nav-toggle'), n = document.getElementById('nav');
   t.addEventListener('click', function () {
