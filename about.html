@@ -114,6 +114,15 @@
   </div>
 </section>
 
+<script>
+  // Coming from a "path" card on the Services page: note the path in the message box
+  (function () {
+    var paths = { refresh: 'Refresh', move: 'Move it somewhere easier', fresh: 'Start fresh' };
+    var p = new URLSearchParams(location.search).get('path');
+    var msg = document.getElementById('msg');
+    if (p && paths[p] && msg && !msg.value) msg.value = "I'm interested in the \u201c" + paths[p] + "\u201d path.\n\n";
+  })();
+</script>
 <style>
   @media (max-width: 860px) { #about-grid, #contact-grid { grid-template-columns: 1fr !important; } }
 </style>
