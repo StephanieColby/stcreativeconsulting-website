@@ -456,7 +456,7 @@ h1 em, h2 em { color: #9A7A45; }
 .band-fan, .ph-fan, .deco-arch span {
   background:
     radial-gradient(circle at 50% 100%, transparent 0 30%, var(--gold) 30% calc(30% + 1px), transparent calc(30% + 1px) 36%, var(--gold) 36% calc(36% + 1px), transparent calc(36% + 1px)),
-    repeating-conic-gradient(from -90deg at 50% 100%, var(--gold) 0deg 0.7deg, transparent 0.7deg 12deg);
+    repeating-conic-gradient(from -90.35deg at 50% calc(100% - 1px), var(--gold) 0deg 0.7deg, transparent 0.7deg 12deg);
   -webkit-mask: radial-gradient(circle at 50% 100%, transparent 0 30%, #000 30% 70%, transparent 71%);
           mask: radial-gradient(circle at 50% 100%, transparent 0 30%, #000 30% 70%, transparent 71%);
 }
