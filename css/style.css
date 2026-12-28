@@ -493,3 +493,6 @@ h1 em, h2 em { color: #9A7A45; }
 @media (prefers-reduced-motion: reduce) {
   .card-link:hover, .card-link:focus-visible { box-shadow: 0 0 0 1px var(--gold); }
 }
+/* Starter kit fine print */
+.kit-note { font-size: 13px; line-height: 1.6; margin: 14px 0 0; opacity: .85; }
+.card.featured .price { color: #E5D2AE; }
