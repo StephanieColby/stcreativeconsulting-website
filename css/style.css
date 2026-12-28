@@ -545,3 +545,19 @@ h1 em, h2 em { color: #9A7A45; }
 /* Monthly support prices */
 .monthly-rates { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; margin: 6px 0 14px; font-size: 14px; color: var(--text-soft); }
 .monthly-rates strong { font-family: var(--serif); font-size: 24px; font-weight: 500; color: var(--olive); margin-left: 4px; }
+/* Levels comparison */
+.compare-sub { text-align: center; color: var(--text-soft); max-width: 620px; margin: -12px auto 24px; }
+.compare .levels { min-width: 560px; }
+.compare .levels thead th { line-height: 1.2; }
+.compare .levels .lvl { display: block; font-family: var(--sans); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #7A5F33; margin-bottom: 4px; }
+.compare .levels th:first-child { width: 40%; }
+.compare .levels tbody th { font-weight: 400; }
+.compare .levels th:last-child, .compare .levels td:last-child { background: rgba(95,107,58,.07); }
+.compare .levels .group-row th { background: var(--gold-tint); }
+@media (max-width: 600px) {
+  .compare .levels { min-width: 0; }
+  .compare .levels th:first-child { width: 40%; }
+  .compare .levels thead th { font-size: 13px; }
+  .compare .levels .lvl { font-size: 9px; letter-spacing: .1em; }
+  .compare .levels .group-row th { font-size: 15px; }
+}
