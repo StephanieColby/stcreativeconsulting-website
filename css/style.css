@@ -496,3 +496,8 @@ h1 em, h2 em { color: #9A7A45; }
 /* Starter kit fine print */
 .kit-note { font-size: 13px; line-height: 1.6; margin: 14px 0 0; opacity: .85; }
 .card.featured .price { color: #E5D2AE; }
+/* All cards and price tiers get the same gentle lift as the path cards */
+@media (prefers-reduced-motion: no-preference) {
+  .card, .tier { transition: transform .25s ease, box-shadow .25s ease; }
+  .card:hover, .tier:hover { transform: translateY(-6px); box-shadow: 0 14px 28px -14px rgba(51,53,46,.35); }
+}
